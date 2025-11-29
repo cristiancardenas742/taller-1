@@ -1,0 +1,100 @@
+  /* ==================================== */
+      /* ANIMACIONES CSS3 - SOLUCIÓN COMPLETA */
+      /* ==================================== */
+
+      /* Contenedor general para mostrar las cajas */
+      .contenedor {
+        display: flex;
+        gap: 40px;
+        margin-top: 40px;
+        padding: 20px;
+        flex-wrap: wrap; 
+      }
+
+      /* ------------------------------ */
+      /* 1. ANIMACIÓN SIMPLE CON KEYFRAMES */
+      /* ------------------------------ */
+      .caja-1 {
+        width: 100px;
+        height: 100px;
+        background-color: #a8e6cf;
+        animation: mover 4s infinite;
+      }
+     
+      /* Keyframes: movimiento vertical */
+      @keyframes mover {
+        0% {
+          transform: translateY(0);
+        }
+        100% {
+          transform: translateY(200px);
+        }
+      }
+
+      /* ------------------------------ */
+      /* 2. ANIMACIÓN CON MÚLTIPLES PASOS */
+      /* ------------------------------ */
+      .caja-2 {
+        width: 100px;
+        height: 100px;
+        background-color: #ffd3b6;
+        animation: cambiar-color 6s infinite;
+      }
+
+      @keyframes cambiar-color {
+        0% {
+          opacity: 0;
+        }
+        25% {
+          opacity: 0.5;
+        }
+        50% {
+          opacity: 1;
+        }
+         75% {
+          opacity: 0.5;
+        }
+        100% {
+             opacity: 0;
+        }
+      }
+
+      /* ------------------------------ */
+      /* 3. TRANSICIONES */
+      /* ------------------------------ */
+      .caja-3 {
+        width: 100px;
+        height: 100px;
+        background-color: #379683;
+        transition: background-color 2s ease, transform 1s ease;
+      }
+
+      /* Al pasar el mouse cambia tamaño y color */
+      .caja-3:hover {
+        transform: scale(1.2);
+        background-color: #ff8b94;
+      }
+
+      /* ------------------------------ */
+      /* 4. ANIMACIÓN CON RETRASO Y FUNCIÓN DE TIEMPO */
+      /* ------------------------------ */
+      .caja-4 {
+        width: 100px;
+        height: 100px;
+        background-color: #ff8b94;
+        animation: girar 4s ease-in-out 1s infinite;
+        /*                ↑   ↑      ↑
+            duración ————|   |      |
+        función de tiempo ———|      |
+            delay (1s) ————————|
+      */
+      }
+
+      @keyframes girar {
+        0% {
+          transform: rotate(0deg);
+        }
+        100% {
+          transform: rotate(360deg);
+        }
+      }
